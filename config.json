@@ -1,0 +1,128 @@
+{
+  "login": "AJ913",
+  "banner": "ADI",
+  "tagline": "ML engineer & full-stack dev who turns signals into models",
+  "location": "India",
+  "about": [
+    "building Rozgo, a full-stack app, one commit at a time",
+    "trained a bank fraud detector on imbalanced transactions",
+    "predicted mental-health scores from survey data",
+    "classified respiratory signals for a research project",
+    "built an automatic drug dispenser on a microcontroller"
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "abbr": "Py",
+      "color": "#3776ab"
+    },
+    {
+      "name": "Java",
+      "abbr": "Jv",
+      "color": "#e76f00"
+    },
+    {
+      "name": "JavaScript",
+      "abbr": "JS",
+      "color": "#f7df1e"
+    },
+    {
+      "name": "React",
+      "abbr": "Re",
+      "color": "#61dafb"
+    },
+    {
+      "name": "Node.js",
+      "abbr": "No",
+      "color": "#5fa04e"
+    },
+    {
+      "name": "MongoDB",
+      "abbr": "Mg",
+      "color": "#47a248"
+    },
+    {
+      "name": "TensorFlow",
+      "abbr": "TF",
+      "color": "#ff6f00"
+    },
+    {
+      "name": "PyTorch",
+      "abbr": "PT",
+      "color": "#ee4c2c"
+    },
+    {
+      "name": "scikit-learn",
+      "abbr": "SK",
+      "color": "#f7931e"
+    },
+    {
+      "name": "Pandas",
+      "abbr": "Pd",
+      "color": "#8a7cff"
+    },
+    {
+      "name": "HTML/CSS",
+      "abbr": "<>",
+      "color": "#e34f26"
+    },
+    {
+      "name": "Git",
+      "abbr": "Gt",
+      "color": "#f05032"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "Mental_health_score_prediction",
+      "description": "Predicts a mental-health score from lifestyle and survey features with a tuned ML pipeline.",
+      "language": "Python",
+      "tags": [
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    {
+      "repo": "Research-project-Respiratory",
+      "description": "Research on respiratory signals: cleaning, features and models that read breathing patterns.",
+      "language": "Python",
+      "tags": [
+        "DSP",
+        "ML"
+      ]
+    },
+    {
+      "repo": "Automatic-Drug-Dispenser",
+      "description": "A dispenser that releases the right dose at the right time, on its own.",
+      "language": "C++",
+      "tags": [
+        "IoT",
+        "Hardware"
+      ]
+    },
+    {
+      "repo": "cry_sound_of_baby",
+      "description": "Listens to a baby's cry and classifies what it might mean from the audio.",
+      "language": "Python",
+      "tags": [
+        "Audio",
+        "Deep learning"
+      ]
+    }
+  ],
+  "use_pinned": true,
+  "socials": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/AJ913"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/adwin-justa-manuel"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:adwinjustamanuel913@gmail.com"
+    }
+  ]
+}
