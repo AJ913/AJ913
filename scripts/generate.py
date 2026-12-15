@@ -446,7 +446,7 @@ def streak(t, data):
     rx = gx + weeks * cell + 12
     body.append(txt(rx, gy + 14, f"{data['total']:,}", 20, "a", d=20, weight="bold"))
     body.append(txt(rx, gy + 30, "contributions", 10, "m", d=20))
-    body.append(txt(rx, gy + 52, f"{cur} days", 14, "a", d=21, weight="bold"))
+    body.append(txt(rx, gy + 52, f"{cur} day{'' if cur == 1 else 's'}", 14, "a", d=21, weight="bold"))
     body.append(txt(rx, gy + 66, "current streak", 10, "m", d=21))
     body.append(txt(rx, gy + 86, f"best {longest}d", 10, "m", d=22))
     return svg(int(max(W, rx + 110)), int(h), t, "".join(body))
@@ -458,7 +458,7 @@ def project(t, p, idx):
     body.append(sq(22, 22, 14, t["accent"], 0, 3))
     body.append(txt(44, 34, p["repo"], 15, "a", d=1, weight="bold"))
     body.append(txt(48 + len(p["repo"]) * 9.1, 34, "Public", 10, "m", d=2))
-    for i in range(3):
+    for i in range(3 if len(p["repo"]) < 26 else 0):
         body.append(sq(HALF - 30 - i * 12, 24, 9, t["levels"][4 - i], 3 + i, 1.5))
     for j, line in enumerate(wrap(p.get("description") or "", 50)[:3]):
         body.append(txt(22, 62 + j * 18, line, 12, d=4 + j))
@@ -508,6 +508,11 @@ def main():
     data["_portrait"] = portrait_grid(data.get("avatar"))
     projects = data["pinned"] if CFG.get("use_pinned") and data["pinned"] else CFG["projects"]
     projects = projects[:4]
+    known = {p["repo"].lower(): p for p in CFG["projects"]}
+    for p in projects:  # fill gaps in pinned repos from config.json
+        k = known.get(p["repo"].lower(), {})
+        p["description"] = p.get("description") or k.get("description") or "Work in progress."
+        p["tags"] = p.get("tags") or k.get("tags", [])
     OUT.mkdir(exist_ok=True)
     for old in OUT.glob("*.svg"):
         old.unlink()
